@@ -1,0 +1,6 @@
+{
+  "name": "PIXEL CRAFT",
+  "description": "PIXEL CRAFT - Realistic 3D Voxel Survival with Vibrant Visuals shaders, dynamic lighting, 3x3 crafting, farming, wildlife, and customizable controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
